@@ -1,0 +1,1 @@
+{"parentInstanceId": "pqEBDazSEprX5cZoOfsvj", "fragment": "<form><label>Test label</label><input type=\"email\" name=\"email\" placeholder=\"Email\" /><textarea name=\"msg\" placeholder=\"Message\"></textarea><select name=\"act\"><option value=\"a\" selected>Option A</option><option value=\"b\">Option B</option></select></form>"}

@@ -1,0 +1,1 @@
+<div ws:style={css`margin-top: 20px; text-align: center;`}><a href="https://gridpro.com/product/gridpro-xpress-series" ws:style={css`font-family: 'Overpass', sans-serif; font-weight: 600; font-size: 1rem; color: #0d7c74; text-decoration: underline; text-underline-offset: 3px;`}>Learn more about the GridPro Xpress Series</a></div>

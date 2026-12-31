@@ -1,0 +1,7 @@
+[
+  {"tool": "preview.start", "input": {"source": "session", "mode": "iterative", "imageDomains": ["media.gridpro.com"]}},
+  {"tool": "screenshot", "input": {"path": "/", "output": "screenshots/desktop-1440.png", "viewport": {"width": 1440, "height": 900}, "fullPage": true, "waitUntil": "networkidle", "waitForTimeout": 500, "includeImageMetrics": true}},
+  {"tool": "screenshot", "input": {"path": "/", "output": "screenshots/tablet-768.png", "viewport": {"width": 768, "height": 1024}, "fullPage": true, "waitUntil": "networkidle", "waitForTimeout": 500, "includeImageMetrics": true}},
+  {"tool": "screenshot", "input": {"path": "/", "output": "screenshots/mobile-390.png", "viewport": {"width": 390, "height": 844}, "fullPage": true, "waitUntil": "networkidle", "waitForTimeout": 500, "includeImageMetrics": true}},
+  {"tool": "preview.stop", "input": {}}
+]
